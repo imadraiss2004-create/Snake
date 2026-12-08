@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Pixel Snake</string>
+    <string name="console_brand">PIXEL-01</string>
+    <string name="console_model">DOT MATRIX STEREO</string>
+    <string name="battery_label">BATTERY</string>
+
+    <string name="hud_score">SCORE</string>
+    <string name="hud_best">BEST</string>
+    <string name="hud_speed">SPD</string>
+    <string name="mode_classic">CLASSIC</string>
+    <string name="mode_wrap">WRAP</string>
+    <string name="mode_all">ALL</string>
+    <string name="mode_classic_desc">SOLID WALLS</string>
+    <string name="mode_wrap_desc">PORTAL EDGES</string>
+
+    <string name="ready_title">PIXEL SNAKE</string>
+    <string name="ready_prompt">PRESS START OR D-PAD</string>
+    <string name="paused_title">PAUSED</string>
+    <string name="paused_subtitle">PRESS START TO RESUME</string>
+    <string name="game_over_title">GAME OVER</string>
+    <string name="new_best_badge">NEW BEST!</string>
+    <string name="final_length_fmt">LEN %1$d</string>
+    <string name="final_time_fmt">TIME %1$s</string>
+
+    <string name="action_start">START</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_mode">MODE</string>
+    <string name="action_scores">SCORES</string>
+    <string name="action_back">BACK</string>
+    <string name="action_clear">CLEAR</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_confirm_clear">CLEAR ALL</string>
+    <string name="action_switch_mode">SWITCH</string>
+
+    <string name="scores_title">HIGH SCORES</string>
+    <string name="scores_classic_best">CLASSIC BEST</string>
+    <string name="scores_wrap_best">WRAP BEST</string>
+    <string name="scores_total_runs">RUNS</string>
+    <string name="scores_max_length">MAX LEN</string>
+    <string name="scores_recent_header">TOP &amp; RECENT RUNS</string>
+    <string name="scores_sort_top">TOP</string>
+    <string name="scores_sort_recent">RECENT</string>
+    <string name="scores_empty_title">NO RUNS RECORDED</string>
+    <string name="scores_empty_hint">Play a round in Classic or Wrap mode to record your local high scores.</string>
+    <string name="scores_clear_title">Clear Local Scores?</string>
+    <string name="scores_clear_message">This will permanently remove all saved high scores and run history on this device.</string>
+
+    <string name="switch_mode_title">Switch Wall Mode?</string>
+    <string name="switch_mode_message">Switching from %1$s to %2$s will reset your current active run.</string>
+
+    <string name="cd_dpad_up">Move snake up</string>
+    <string name="cd_dpad_down">Move snake down</string>
+    <string name="cd_dpad_left">Move snake left</string>
+    <string name="cd_dpad_right">Move snake right</string>
+    <string name="cd_start_pause">Start or pause game</string>
+    <string name="cd_mode_toggle">Toggle Classic or Wrap-Around wall mode</string>
+    <string name="cd_open_scores">Open local high scores</string>
+    <string name="cd_back_to_game">Return to game console</string>
+    <string name="cd_clear_scores">Clear saved local scores</string>
+    <string name="cd_lcd_board">Pixel Snake LCD playfield</string>
+</resources>

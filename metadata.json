@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Snake",
+  "description": "Classic handheld LCD green pixel-matrix Snake game with dedicated D-pad controls, Classic and Wrap-Around wall modes, and local high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
